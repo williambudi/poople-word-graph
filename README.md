@@ -4,7 +4,7 @@ A word graph visualization for [poople.io](https://poople.io) — the daily word
 
 Every 4-letter English word that can reach POOP (4,931 of them), connected by one-letter swaps (28,467 links), laid out as a planetary system: POOP is the sun, and each orbit is one more step away.
 
-**[▶ Open the live map](https://USERNAME.github.io/poople-word-graph/)**
+**[▶ Open the live map](https://williambudi.github.io/poople-word-graph/)**
 
 ## Features
 
